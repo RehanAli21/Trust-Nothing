@@ -1,0 +1,25 @@
+Game Name: Trust Nothing
+
+FPS character control
+
+game starts with UI where user can see 2 buttons start game and Quit Game in the center and at the end of screen we will write Building by Rehan Shah
+
+when user clicks the start and it goes in a room with user.
+
+The end goal will be to reach last room which will only have one door.
+
+The game design is user have to pass rooms with different traps and each room will have multiple door with unique color to each door in which half will be useless and half will move to random room and because the rooms are random and repeated the user have to follow a certain pattern of door with particular color for example 01102102 each number has a color associated with it when user starts game and user does not have to follow a order user can go 041231 which will fulfil the 011 so that user can pass the rooms and it is not impossible for user to complete game now there are multiple rooms which are
+
+- room with bouncing balls around room and some will explode on user touch and user have to restart the room and some balls does not do anything.
+
+- room with horror where when user move some distance from spawn position user will hear whisper of hello from behind and when user see behind there will be a person which will be horrifying to see and it will scream for jump scares and after some time it will chase the user. Then user have to go to a user door to pass room and if person catches user restart room. In this also sometimes the person will be there sometimes not and sometime person will chase sometimes not.
+
+- room which is built from block in floor and some floor blocks can fall.
+
+- room with a maze, now the maze should be random everytime and it should have 1 reward which is a map which tells exactly which color of ddor user have to go through to pass game and there should be multiple exists to different doors, and a person which will follow them in slow speed.
+
+- room with razors in shape of wall which can be started from left, right, top, bottom or front but not from back. razor can start from any direction and can do move in randomize percentage from room for example when be razor start from left and only move to half of room and then stops or razor can go from left to right.
+
+- A plain room without any traps it can only come after half the pattern is achieved
+
+- A large room which have lamp at the center of room and user can hear whisper but there is no trap, the voices will come randomly from different points in the rooms.
