@@ -16,10 +16,10 @@ The game design is user have to pass rooms with different traps and each room wi
 
 - room which is built from block in floor and some floor blocks can fall.
 
-- room with a maze, now the maze should be random everytime and it should have 1 reward which is a map which tells exactly which color of ddor user have to go through to pass game and there should be multiple exists to different doors, and a person which will follow them in slow speed.
+- room with a maze, now the maze should be random every time and it should have 1 reward which is a map which tells exactly which color of door user have to go through to pass game and there should be multiple exists to different doors, and a person which will follow them in slow speed.
 
 - room with razors in shape of wall which can be started from left, right, top, bottom or front but not from back. razor can start from any direction and can do move in randomize percentage from room for example when be razor start from left and only move to half of room and then stops or razor can go from left to right.
 
-- A plain room without any traps it can only come after half the pattern is achieved
+- A plain room without any traps it can only come after half the pattern is achieved (changes, the door will have have material as walls so user get confused but the each door works exactly the same in terms of functionality)
 
-- A large room which have lamp at the center of room and user can hear whisper but there is no trap, the voices will come randomly from different points in the rooms.
+- A large room which have lamp at the center of room and no lights and user can hear whisper but there is no trap, the voices will come randomly from different points in the rooms.
