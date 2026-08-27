@@ -481,6 +481,7 @@ Transform:
   - {fileID: 5139747385472629815}
   - {fileID: 4372455676224541687}
   - {fileID: 3800700319885183904}
+  - {fileID: 19522070179288835}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5272836067387203502
@@ -1621,7 +1622,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 7276
+  m_VersionIndex: 7282
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -3508,7 +3509,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 7276
+  m_VersionIndex: 7282
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -3840,6 +3841,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &8220678388137698407
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 19522070179288835}
+  m_Layer: 0
+  m_Name: player_spwan_pos
+  m_TagString: Respawn
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &19522070179288835
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8220678388137698407}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 6.47, z: -13.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2652559604788980887}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8620987711066304639
 GameObject:
   m_ObjectHideFlags: 0
@@ -4018,7 +4050,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 33fdbfa9cccf538418a225c329f5ce23, type: 2}
     - target: {fileID: 5116695632394912446, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_VersionIndex
-      value: 1599
+      value: 1605
       objectReference: {fileID: 0}
     - target: {fileID: 6932082522729988606, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_Name
@@ -4104,7 +4136,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 6733e5b39363fee428d081d2d301911e, type: 2}
     - target: {fileID: 5116695632394912446, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_VersionIndex
-      value: 1620
+      value: 1626
       objectReference: {fileID: 0}
     - target: {fileID: 6932082522729988606, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_Name
@@ -4190,7 +4222,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 2224ba5f8c91df648bb23d2abb8e95de, type: 2}
     - target: {fileID: 5116695632394912446, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_VersionIndex
-      value: 1638
+      value: 1644
       objectReference: {fileID: 0}
     - target: {fileID: 6932082522729988606, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_Name
@@ -4276,7 +4308,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 44db6f6eb46de6f44b19737041921a4b, type: 2}
     - target: {fileID: 5116695632394912446, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_VersionIndex
-      value: 1668
+      value: 1674
       objectReference: {fileID: 0}
     - target: {fileID: 6932082522729988606, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_Name
@@ -4362,7 +4394,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 03a205c5231251d45bab747ee8e18144, type: 2}
     - target: {fileID: 5116695632394912446, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_VersionIndex
-      value: 1614
+      value: 1620
       objectReference: {fileID: 0}
     - target: {fileID: 6932082522729988606, guid: 88cec4abb53e87146944e8dee5a25898, type: 3}
       propertyPath: m_Name
